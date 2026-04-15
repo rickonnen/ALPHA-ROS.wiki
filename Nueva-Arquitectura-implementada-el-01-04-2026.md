@@ -1,4 +1,4 @@
-## 🏗️ Estructura del Proyecto (Arquitectura)
+## Estructura del Proyecto (Arquitectura)
 
 Se utiliza una arquitectura basada en **Features** y el **App Router** de Next.js para mantener una separación clara entre la lógica de negocio, los componentes de UI y las rutas.
 
